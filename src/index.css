@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-text-primary: hsl(210, 15%, 20%);
+    --color-text-secondary: hsl(210, 15%, 40%);
+  }
+  
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    background: hsl(220, 30%, 8%);
+    color: hsl(220, 15%, 90%);
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-primary-600 transition-all duration-200 shadow-lg hover:shadow-glow;
+  }
+  
+  .btn-secondary {
+    @apply bg-dark-surface text-dark-text border border-dark-border px-6 py-3 rounded-lg font-medium hover:bg-dark-border transition-all duration-200;
+  }
+  
+  .card {
+    @apply bg-dark-surface border border-dark-border rounded-lg p-6 shadow-card hover:shadow-glow transition-all duration-300;
+  }
+  
+  .glow-text {
+    @apply text-cyan-400;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+  }
+  
+  .neural-bg {
+    background: radial-gradient(circle at 50% 50%, rgba(0, 255, 255, 0.1) 0%, transparent 50%);
+  }
+}
